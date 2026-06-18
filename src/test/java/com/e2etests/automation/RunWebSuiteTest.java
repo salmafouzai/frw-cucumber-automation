@@ -9,7 +9,7 @@ import io.cucumber.junit.CucumberOptions;
 @CucumberOptions(
 		features = {"C:\\Users\\salma\\eclipse-workspace\\AutomationQA\\src\\spec\\features\\features_files"},
 		plugin = {"pretty","html:target/cucumber-report.html"},
-		tags = ("@tc"),
+		tags = ("@login_valide"),
 		//glue = {"com.e2etests.automation.step_definitions"},
 		monochrome = true, 
 		snippets = CAMELCASE
